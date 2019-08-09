@@ -1,5 +1,3 @@
-# Creación de documento
-
 A continuación se detalla el proceso de la carga de un documento por parte de un usuario con el permiso de cargar documentos.
 
 * El usuario accede al panel de control en el cual debe seleccionar _"Subida de documento"_.
