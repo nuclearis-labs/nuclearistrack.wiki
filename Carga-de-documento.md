@@ -16,4 +16,9 @@ Una vez enviado el formulario y el archivo, el back-end hace lo siguiente:
   * Si se encuentre una entrada, se avisa que el documento es un duplicado.
   * Sin una entrada:
     * Se carga el documento a un proveedor de almacenamiento descentralizado como [Pinata](https://pinata.cloud/)
-    * Se prepara una transacción con toda la información y luego se envía al contrato a ser resguardada.
+    * Se prepara una transacción con la siguiente información y luego se envía al contrato a ser resguardada:
+      * Nombre de archivo
+      * SHA256 Hash del archivo
+      * Enlace a IPFS Gateway para ver archivo
+      * Fecha y hora de subida de archivo
+      * De que lugar geográfico fue subido el archivo
