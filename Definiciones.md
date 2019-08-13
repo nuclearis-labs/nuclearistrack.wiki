@@ -1,4 +1,4 @@
-A continuación unas definiciónes de terminos usados en este Wiki.
+A continuación unas definiciones de términos usados en este Wiki.
 
 ## Clientes
 Una empresa privada o estatal que emite una orden de compra por la compra de un producto a NUCLEARIS.
