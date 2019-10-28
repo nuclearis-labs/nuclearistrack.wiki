@@ -1,9 +1,11 @@
-Hola y bienvenido al Wiki de la plataforma **NUCLEARIS Blockchain**.
+Hello and welcome to the **NUCLEARIS Proof of Existence** dApp.
 
-NUCLEARIS Blockchain es una plataforma diseñada para garantizar la autenticidad de la documentación provista por los proveedores de una Material Organization ante sus clientes.
+NUCLEARIS PoE is a platform design to guarantee the authenticity of the documentation provided by the suppliers of a Material Organization before their clients.
 
-La plataforma tiene los siguientes features:
-1. Cargar certificados y protocolos de la fabricación de materia prima o procesos.
-2. Verificar los certificados y protocolos recibidos por el cliente final.
-3. Poder pre-visualizar los documentos y descargar los documentos.
-4. Hacer seguimiento a los lotes de los productos.
+The platform has the following features:
+1. Management of supplier and clients of the respective Material Organization.
+2. Approval case-by-case by the client on creation of the project and following modifications.
+1. Upload documents related with the fabrication of materials or other processes.
+2. Verify received documents by the final client.
+3. Pre-visualize certain documents and download them for further studies.
+4. Compliance with ASME normatives regarding documentation procedures.
